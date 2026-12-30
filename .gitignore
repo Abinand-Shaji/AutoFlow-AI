@@ -1,0 +1,33 @@
+# Secrets & Google OAuth files
+credentials.json
+token.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local database & runtime outputs
+*.db
+*.sqlite
+*.sqlite3
+reports/
+logs/
+*.csv
+*.log
+fig4_*.png
+trace.txt
+
+# Python & virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
